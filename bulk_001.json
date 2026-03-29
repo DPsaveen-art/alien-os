@@ -1,0 +1,136 @@
+{
+  "cases": [
+    {
+      "title": "Kenneth Arnold Sighting",
+      "status": "closed",
+      "summary": "Pilot reports nine crescent-shaped objects over Mount Rainier",
+      "description": "On June 24, 1947, private pilot Kenneth Arnold observed nine unusual objects flying in formation near Mount Rainier, Washington. He estimated their speed at over 1,200 mph and described their movement as 'like a saucer if you skip it across the water'. This incident coined the term 'flying saucer'.",
+      "dateOfIncident": "1947-06-24",
+      "tags": ["ufo", "pilot", "formation", "mount_rainier", "historical"],
+      "createdAt": "2024-03-01T10:00:00.000Z",
+      "updatedAt": "2024-03-01T10:00:00.000Z"
+    },
+    {
+      "title": "Washington DC UFO Incident",
+      "status": "closed",
+      "summary": "Multiple radar contacts over nation's capital trigger military response",
+      "description": "In July 1952, air traffic controllers and military radar detected multiple unidentified objects over Washington DC. The objects were visually confirmed by pilots and tracked on radar for several hours. The incident prompted a major press conference and military investigation.",
+      "dateOfIncident": "1952-07-19",
+      "tags": ["ufo", "radar", "washington_dc", "military", "press_conference"],
+      "createdAt": "2024-03-02T11:00:00.000Z",
+      "updatedAt": "2024-03-02T11:00:00.000Z"
+    },
+    {
+      "title": "Levelland UFO Case",
+      "status": "closed",
+      "summary": "Multiple vehicle engine failures reported during UFO sightings in Texas",
+      "description": "In November 1957, numerous residents of Levelland, Texas, reported encounters with a glowing egg-shaped object that caused vehicle engines and headlights to fail. Police investigated multiple reports and documented the electromagnetic interference effects.",
+      "dateOfIncident": "1957-11-02",
+      "tags": ["ufo", "vehicle_failure", "electromagnetic", "texas", "police"],
+      "createdAt": "2024-03-03T12:00:00.000Z",
+      "updatedAt": "2024-03-03T12:00:00.000Z"
+    }
+  ],
+  "claims": [
+    {
+      "title": "Kenneth Arnold Pilot Testimony",
+      "claimType": "testimony",
+      "summary": "Experienced pilot describes nine high-speed objects in formation",
+      "description": "Kenneth Arnold, a civilian pilot with 9,000 flight hours, provided detailed testimony about observing nine metallic objects flying in a diagonal chain formation. He estimated their speed using landmarks and calculated they were traveling at approximately 1,200 mph, twice the speed of sound.",
+      "case_ref": "Kenneth Arnold Sighting",
+      "tags": ["pilot", "testimony", "speed_calculation", "formation"],
+      "createdAt": "2024-03-01T10:30:00.000Z",
+      "updatedAt": "2024-03-01T10:30:00.000Z"
+    },
+    {
+      "title": "Washington DC Radar Confirmation",
+      "claimType": "evidence",
+      "summary": "Multiple radar systems track unidentified objects over capital",
+      "description": "Washington National Airport radar and Andrews Air Force Base radar simultaneously detected multiple unidentified targets. The objects demonstrated unusual flight characteristics including sudden acceleration and hovering. Radar operators documented the targets' movements and speeds.",
+      "case_ref": "Washington DC UFO Incident",
+      "tags": ["radar", "multiple_systems", "official", "aviation"],
+      "createdAt": "2024-03-02T11:30:00.000Z",
+      "updatedAt": "2024-03-02T11:30:00.000Z"
+    },
+    {
+      "title": "Levelland Vehicle Interference Reports",
+      "claimType": "evidence",
+      "summary": "Multiple witnesses report engine failures during UFO encounters",
+      "description": "At least 15 separate reports documented vehicles experiencing engine failures and electrical interference during encounters with a glowing object. Police officers personally experienced the phenomenon and documented the restart of engines after the object departed.",
+      "case_ref": "Levelland UFO Case",
+      "tags": ["electromagnetic", "vehicle_failure", "police", "multiple_witnesses"],
+      "createdAt": "2024-03-03T12:30:00.000Z",
+      "updatedAt": "2024-03-03T12:30:00.000Z"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Kenneth Arnold Interview Transcript",
+      "type": "document",
+      "description": "Original interview with pilot Kenneth Arnold about his sighting",
+      "publicationDate": "1947-06-25",
+      "verificationStatus": "verified",
+      "case_ref": "Kenneth Arnold Sighting",
+      "claim_ref": "Kenneth Arnold Pilot Testimony",
+      "tags": ["interview", "original", "pilot", "historical"],
+      "createdAt": "2024-03-01T11:00:00.000Z",
+      "updatedAt": "2024-03-01T11:00:00.000Z"
+    },
+    {
+      "title": "Washington DC Radar Logs",
+      "type": "document",
+      "description": "Official air traffic control radar logs from July 1952",
+      "publicationDate": "1952-07-20",
+      "verificationStatus": "verified",
+      "case_ref": "Washington DC UFO Incident",
+      "claim_ref": "Washington DC Radar Confirmation",
+      "tags": ["official", "radar", "aviation", "logs"],
+      "createdAt": "2024-03-02T12:00:00.000Z",
+      "updatedAt": "2024-03-02T12:00:00.000Z"
+    },
+    {
+      "title": "Levelland Police Department Report",
+      "type": "document",
+      "description": "Official police investigation of UFO-related vehicle failures",
+      "publicationDate": "1957-11-03",
+      "verificationStatus": "verified",
+      "case_ref": "Levelland UFO Case",
+      "claim_ref": "Levelland Vehicle Interference Reports",
+      "tags": ["police", "official", "investigation", "electromagnetic"],
+      "createdAt": "2024-03-03T13:00:00.000Z",
+      "updatedAt": "2024-03-03T13:00:00.000Z"
+    }
+  ],
+  "evidence_items": [
+    {
+      "title": "Kenneth Arnold Flight Path Map",
+      "type": "document",
+      "description": "Map showing flight path and object locations from Arnold's testimony",
+      "case_ref": "Kenneth Arnold Sighting",
+      "claim_ref": "Kenneth Arnold Pilot Testimony",
+      "tags": ["map", "flight_path", "documentation", "analysis"],
+      "createdAt": "2024-03-01T11:30:00.000Z",
+      "updatedAt": "2024-03-01T11:30:00.000Z"
+    },
+    {
+      "title": "Washington DC Radar Photograph",
+      "type": "photo",
+      "description": "Photograph of radar screen showing unidentified targets",
+      "case_ref": "Washington DC UFO Incident",
+      "claim_ref": "Washington DC Radar Confirmation",
+      "tags": ["radar", "photo", "screen_capture", "military"],
+      "createdAt": "2024-03-02T12:30:00.000Z",
+      "updatedAt": "2024-03-02T12:30:00.000Z"
+    },
+    {
+      "title": "Levelland Witness Statements",
+      "type": "document",
+      "description": "Collection of written statements from affected motorists",
+      "case_ref": "Levelland UFO Case",
+      "claim_ref": "Levelland Vehicle Interference Reports",
+      "tags": ["witness", "statements", "documentation", "multiple_sources"],
+      "createdAt": "2024-03-03T13:30:00.000Z",
+      "updatedAt": "2024-03-03T13:30:00.000Z"
+    }
+  ]
+}

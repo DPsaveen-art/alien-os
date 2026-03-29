@@ -1,0 +1,218 @@
+{
+  "cases": [
+    {
+      "title": "Roswell UFO Crash Site Investigation",
+      "status": "active",
+      "summary": "Military investigation of alleged UFO crash in New Mexico",
+      "description": "Comprehensive analysis of debris recovery, witness testimony, and subsequent military response. The incident involved the recovery of unusual metallic debris and alleged retrieval of non-human biological materials.",
+      "dateOfIncident": "1947-07-08",
+      "tags": ["ufo", "crash", "military", "roswell"],
+      "createdAt": "2024-01-15T10:00:00.000Z",
+      "updatedAt": "2024-01-15T10:00:00.000Z"
+    },
+    {
+      "title": "Phoenix Lights Incident",
+      "status": "active",
+      "summary": "Mass UFO sighting over Arizona desert",
+      "description": "Thousands of witnesses reported seeing a series of stationary lights in a V-formation over Phoenix on March 13, 1997. The lights remained visible for several hours and were documented by numerous video recordings.",
+      "dateOfIncident": "1997-03-13",
+      "tags": ["ufo", "lights", "phoenix", "mass_sighting"],
+      "createdAt": "2024-01-20T14:30:00.000Z",
+      "updatedAt": "2024-01-20T14:30:00.000Z"
+    },
+    {
+      "title": "Rendlesham Forest Incident",
+      "status": "closed",
+      "summary": "USAF personnel encounter unexplained aircraft",
+      "description": "In December 1980, USAF personnel stationed at RAF Woodbridge reported unusual lights and a potential landed craft in Rendlesham Forest. The incident involved multiple military witnesses and official documentation.",
+      "dateOfIncident": "1980-12-27",
+      "tags": ["ufo", "military", "uk", "forest"],
+      "createdAt": "2024-01-10T09:15:00.000Z",
+      "updatedAt": "2024-01-12T16:45:00.000Z"
+    }
+  ],
+  "claims": [
+    {
+      "title": "Witness Testimony - Major Jesse Marcel",
+      "claimType": "testimony",
+      "summary": "Intelligence officer describes metallic debris properties",
+      "description": "Major Jesse Marcel, senior intelligence officer at Roswell Army Air Field, provided detailed testimony about the recovered debris. He described the material as being incredibly lightweight, strong, and possessing properties beyond known metallurgy. Marcel stated the material could not be cut, burned, or deformed by conventional means.",
+      "case_ref": "Roswell UFO Crash Site Investigation",
+      "tags": ["witness", "military", "debris", "testimony"],
+      "createdAt": "2024-01-15T11:00:00.000Z",
+      "updatedAt": "2024-01-15T11:00:00.000Z"
+    },
+    {
+      "title": "Video Evidence - Phoenix Lights",
+      "claimType": "evidence",
+      "summary": "Multiple video recordings confirm V-formation of lights",
+      "description": "Amateur and professional videographers captured the Phoenix Lights phenomenon from multiple angles. The recordings show five to seven lights in a perfect V-formation, remaining stationary for extended periods before moving as a unit.",
+      "case_ref": "Phoenix Lights Incident",
+      "tags": ["video", "evidence", "formation", "lights"],
+      "createdAt": "2024-01-20T15:00:00.000Z",
+      "updatedAt": "2024-01-20T15:00:00.000Z"
+    },
+    {
+      "title": "Radar Data - RAF Bentwaters",
+      "claimType": "evidence",
+      "summary": "Radar systems track multiple unidentified targets",
+      "description": "RAF Bentwaters radar operators tracked multiple unidentified targets performing impossible maneuvers. The objects were tracked at speeds exceeding 4,000 mph and making instantaneous right-angle turns, well beyond conventional aircraft capabilities.",
+      "case_ref": "Rendlesham Forest Incident",
+      "tags": ["radar", "evidence", "military", "tracking"],
+      "createdAt": "2024-01-10T10:30:00.000Z",
+      "updatedAt": "2024-01-10T10:30:00.000Z"
+    },
+    {
+      "title": "Physical Trace Evidence - Val Johnson",
+      "claimType": "allegation",
+      "summary": "Abduction experiencer describes physical evidence left behind",
+      "description": "Val Johnson, a police officer from Minnesota, reported an encounter with a hovering craft in 1979. Subsequent investigation revealed unusual electromagnetic readings and circular ground impressions that persisted for weeks.",
+      "case_ref": "Phoenix Lights Incident",
+      "tags": ["abduction", "physical_evidence", "em", "ground_traces"],
+      "createdAt": "2024-01-22T08:45:00.000Z",
+      "updatedAt": "2024-01-22T08:45:00.000Z"
+    },
+    {
+      "title": "Military Eyewitness - Colonel Halt",
+      "claimType": "statement",
+      "summary": "Deputy Base Commander confirms unusual aerial phenomena",
+      "description": "Colonel Charles Halt, Deputy Base Commander at RAF Bentwaters, provided official statement confirming the radar detections and visual sightings during the Rendlesham Forest incident. Halt described seeing a structured craft with landing lights and confirmed the radar returns.",
+      "case_ref": "Rendlesham Forest Incident",
+      "tags": ["military", "official", "confirmation", "command"],
+      "createdAt": "2024-01-10T11:15:00.000Z",
+      "updatedAt": "2024-01-10T11:15:00.000Z"
+    },
+    {
+      "title": "Scientific Analysis - Metallurgical Report",
+      "claimType": "accusation",
+      "summary": "Government scientists conceal true nature of recovered materials",
+      "description": "Classified metallurgical analysis allegedly conducted on Roswell debris materials. Sources within the scientific community claim that initial analysis showed extraordinary properties, but results were suppressed and materials replaced with conventional substitutes.",
+      "case_ref": "Roswell UFO Crash Site Investigation",
+      "tags": ["scientific", "analysis", "concealment", "metallurgy"],
+      "createdAt": "2024-01-18T13:20:00.000Z",
+      "updatedAt": "2024-01-18T13:20:00.000Z"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Official Military Report - Project Mogul",
+      "type": "document",
+      "description": "Classified military analysis report on UFO phenomena and potential Soviet technology",
+      "publicationDate": "1969-12-23",
+      "verificationStatus": "verified",
+      "case_ref": "Roswell UFO Crash Site Investigation",
+      "claim_ref": "Witness Testimony - Major Jesse Marcel",
+      "tags": ["official", "classified", "military", "analysis"],
+      "createdAt": "2024-01-15T12:00:00.000Z",
+      "updatedAt": "2024-01-15T12:00:00.000Z"
+    },
+    {
+      "title": "News Report - Phoenix Lights",
+      "type": "document",
+      "description": "Contemporary newspaper coverage of mass UFO sighting event",
+      "publicationDate": "1997-03-14",
+      "verificationStatus": "verified",
+      "case_ref": "Phoenix Lights Incident",
+      "claim_ref": "Video Evidence - Phoenix Lights",
+      "tags": ["media", "newspaper", "coverage", "verified"],
+      "createdAt": "2024-01-20T16:00:00.000Z",
+      "updatedAt": "2024-01-20T16:00:00.000Z"
+    },
+    {
+      "title": "RAF Bentwaters Radar Tapes",
+      "type": "audio",
+      "description": "Original audio recordings of radar operators tracking UFOs",
+      "publicationDate": "1980-12-27",
+      "verificationStatus": "verified",
+      "case_ref": "Rendlesham Forest Incident",
+      "claim_ref": "Radar Data - RAF Bentwaters",
+      "tags": ["audio", "radar", "military", "original"],
+      "createdAt": "2024-01-10T11:45:00.000Z",
+      "updatedAt": "2024-01-10T11:45:00.000Z"
+    },
+    {
+      "title": "Scientific Paper - Atmospheric Phenomena",
+      "type": "document",
+      "description": "Peer-reviewed study on unexplained aerial lights and plasma formations",
+      "publicationDate": "1998-06-15",
+      "verificationStatus": "verified",
+      "case_ref": "Phoenix Lights Incident",
+      "tags": ["scientific", "peer_reviewed", "atmospheric", "plasma"],
+      "createdAt": "2024-01-21T09:30:00.000Z",
+      "updatedAt": "2024-01-21T09:30:00.000Z"
+    },
+    {
+      "title": "Freedom of Information Act Response",
+      "type": "document",
+      "description": "FOIA request response regarding Roswell incident materials",
+      "publicationDate": "1995-08-15",
+      "verificationStatus": "pending",
+      "case_ref": "Roswell UFO Crash Site Investigation",
+      "tags": ["foia", "government", "declassified", "request"],
+      "createdAt": "2024-01-16T14:20:00.000Z",
+      "updatedAt": "2024-01-16T14:20:00.000Z"
+    }
+  ],
+  "evidence_items": [
+    {
+      "title": "Debris Fragment Analysis",
+      "type": "photo",
+      "description": "High-resolution photography of recovered metallic debris from Roswell incident",
+      "case_ref": "Roswell UFO Crash Site Investigation",
+      "claim_ref": "Witness Testimony - Major Jesse Marcel",
+      "tags": ["photo", "analysis", "debris", "metallurgical"],
+      "createdAt": "2024-01-15T13:30:00.000Z",
+      "updatedAt": "2024-01-15T13:30:00.000Z"
+    },
+    {
+      "title": "Phoenix Lights Video Recording",
+      "type": "video",
+      "description": "Amateur video footage showing V-formation of stationary lights over Phoenix",
+      "case_ref": "Phoenix Lights Incident",
+      "claim_ref": "Video Evidence - Phoenix Lights",
+      "tags": ["video", "formation", "lights", "night_vision"],
+      "createdAt": "2024-01-20T17:15:00.000Z",
+      "updatedAt": "2024-01-20T17:15:00.000Z"
+    },
+    {
+      "title": "Radar Screen Capture",
+      "type": "photo",
+      "description": "Photograph of radar display showing multiple unidentified targets",
+      "case_ref": "Rendlesham Forest Incident",
+      "claim_ref": "Radar Data - RAF Bentwaters",
+      "tags": ["radar", "photo", "military", "screen_capture"],
+      "createdAt": "2024-01-10T12:30:00.000Z",
+      "updatedAt": "2024-01-10T12:30:00.000Z"
+    },
+    {
+      "title": "Ground Impression Cast",
+      "type": "physical",
+      "description": "Plaster cast of circular ground impression found at alleged landing site",
+      "case_ref": "Phoenix Lights Incident",
+      "claim_ref": "Physical Trace Evidence - Val Johnson",
+      "tags": ["physical", "cast", "ground_traces", "impression"],
+      "createdAt": "2024-01-22T10:00:00.000Z",
+      "updatedAt": "2024-01-22T10:00:00.000Z"
+    },
+    {
+      "title": "Electromagnetic Field Reading",
+      "type": "document",
+      "description": "Instrument measurements of unusual electromagnetic phenomena",
+      "case_ref": "Phoenix Lights Incident",
+      "claim_ref": "Physical Trace Evidence - Val Johnson",
+      "tags": ["em", "measurements", "scientific", "instrumentation"],
+      "createdAt": "2024-01-22T11:30:00.000Z",
+      "updatedAt": "2024-01-22T11:30:00.000Z"
+    },
+    {
+      "title": "Witness Sketch Drawing",
+      "type": "document",
+      "description": "Hand-drawn sketch of UFO craft made by military witness",
+      "case_ref": "Rendlesham Forest Incident",
+      "claim_ref": "Military Eyewitness - Colonel Halt",
+      "tags": ["sketch", "eyewitness", "military", "drawing"],
+      "createdAt": "2024-01-10T13:45:00.000Z",
+      "updatedAt": "2024-01-10T13:45:00.000Z"
+    }
+  ]
+}

@@ -1,0 +1,705 @@
+{
+  "cases": [
+    {
+      "title": "Roswell UFO Crash Investigation",
+      "status": "active",
+      "summary": "Military investigation of alleged aerial vehicle crash in New Mexico desert",
+      "description": "In July 1947, the U.S. military recovered unusual debris from a ranch near Roswell, New Mexico. Initial press release announced a 'flying disc' recovery, later retracted as a weather balloon. Multiple witnesses including military personnel reported metallic debris with unusual properties.",
+      "dateOfIncident": "1947-07-08",
+      "tags": ["ufo", "crash", "military", "roswell", "debris"],
+      "createdAt": "2024-01-15T10:00:00.000Z",
+      "updatedAt": "2024-01-15T10:00:00.000Z"
+    },
+    {
+      "title": "Phoenix Lights Mass Sighting",
+      "status": "active",
+      "summary": "Thousands witness formation of stationary lights over Arizona",
+      "description": "On March 13, 1997, thousands of Phoenix residents observed a series of lights in a V-formation hovering silently for hours. The event was documented by numerous video recordings and reported by multiple news outlets. Military officials provided conflicting explanations.",
+      "dateOfIncident": "1997-03-13",
+      "tags": ["ufo", "lights", "mass_sighting", "phoenix", "video_evidence"],
+      "createdAt": "2024-01-20T14:30:00.000Z",
+      "updatedAt": "2024-01-20T14:30:00.000Z"
+    },
+    {
+      "title": "Rendlesham Forest Incident",
+      "status": "closed",
+      "summary": "USAF personnel report unusual lights and potential craft landing",
+      "description": "In December 1980, U.S. Air Force personnel at RAF Woodbridge, England, reported multiple nights of unusual lights in nearby Rendlesham Forest. Deputy Base Commander Charles Halt documented the events in an official memorandum, including radiation readings and physical trace evidence.",
+      "dateOfIncident": "1980-12-27",
+      "tags": ["ufo", "military", "uk", "forest", "radar"],
+      "createdAt": "2024-01-10T09:15:00.000Z",
+      "updatedAt": "2024-01-12T16:45:00.000Z"
+    },
+    {
+      "title": "Tic Tac USS Nimitz Encounter",
+      "status": "active",
+      "summary": "Navy pilots track unidentified aerial objects exhibiting advanced flight characteristics",
+      "description": "In November 2004, U.S. Navy pilots from USS Nimitz carrier group encountered multiple unidentified objects. FLIR video captured objects accelerating at extreme speeds and performing maneuvers beyond known aircraft capabilities. Official Navy reports confirmed the encounters.",
+      "dateOfIncident": "2004-11-14",
+      "tags": ["ufo", "military", "navy", "flir", "tic_tac"],
+      "createdAt": "2024-02-01T11:20:00.000Z",
+      "updatedAt": "2024-02-01T11:20:00.000Z"
+    },
+    {
+      "title": "Belgian UFO Wave",
+      "status": "closed",
+      "summary": "Mass sightings across Belgium trigger military response",
+      "description": "From November 1989 to April 1990, thousands of Belgians reported large triangular objects. Belgian military scrambled F-16s and documented objects on radar. The Belgian military officially acknowledged the events and released radar data.",
+      "dateOfIncident": "1989-11-29",
+      "tags": ["ufo", "mass_sighting", "military", "belgium", "triangular"],
+      "createdAt": "2024-01-25T13:45:00.000Z",
+      "updatedAt": "2024-01-25T13:45:00.000Z"
+    },
+    {
+      "title": "Shag Harbour UFO Incident",
+      "status": "closed",
+      "summary": "Royal Canadian Navy searches for crashed object in Nova Scotia waters",
+      "description": "On October 4, 1967, multiple witnesses observed a large illuminated object crash into Shag Harbour, Nova Scotia. Royal Canadian Navy conducted an extensive underwater search for several days. Official documents confirm the search but no object was recovered.",
+      "dateOfIncident": "1967-10-04",
+      "tags": ["ufo", "crash", "military", "canada", "water"],
+      "createdAt": "2024-02-05T10:30:00.000Z",
+      "updatedAt": "2024-02-05T10:30:00.000Z"
+    },
+    {
+      "title": "Westall UFO Sighting",
+      "status": "closed",
+      "summary": "Students and teachers observe multiple flying objects over Melbourne school",
+      "description": "On April 6, 1966, over 200 students and teachers at Westall High School in Melbourne, Australia, witnessed several disc-shaped objects. Multiple witnesses reported the objects landing behind the school. Official investigation documented the testimony but provided no explanation.",
+      "dateOfIncident": "1966-04-06",
+      "tags": ["ufo", "mass_sighting", "school", "australia", "landing"],
+      "createdAt": "2024-02-10T15:20:00.000Z",
+      "updatedAt": "2024-02-10T15:20:00.000Z"
+    },
+    {
+      "title": "O'Hare Airport UFO Sighting",
+      "status": "active",
+      "summary": "Airport employees and pilots report saucer-shaped object over Chicago O'Hare",
+      "description": "On November 7, 2006, multiple United Airlines employees and pilots at Chicago O'Hare International Airport observed a metallic disc-shaped object hovering over Gate C17. The object reportedly shot upward through the clouds at high speed. FAA initially denied radar detection.",
+      "dateOfIncident": "2006-11-07",
+      "tags": ["ufo", "airport", "aviation", "chicago", "multiple_witnesses"],
+      "createdAt": "2024-02-15T12:10:00.000Z",
+      "updatedAt": "2024-02-15T12:10:00.000Z"
+    },
+    {
+      "title": "Stephenville Lights Incident",
+      "status": "closed",
+      "summary": "Texas town reports multiple nights of unusual aerial phenomena",
+      "description": "In January 2008, residents of Stephenville, Texas, reported multiple sightings of unusual lights and objects. Some witnesses reported military jets pursuing the objects. Military initially denied activity, later confirmed F-16 training exercises.",
+      "dateOfIncident": "2008-01-08",
+      "tags": ["ufo", "lights", "military", "texas", "pursuit"],
+      "createdAt": "2024-02-20T09:45:00.000Z",
+      "updatedAt": "2024-02-20T09:45:00.000Z"
+    },
+    {
+      "title": "Varginha UFO Incident",
+      "status": "active",
+      "summary": "Brazilian military allegedly captures unusual entities in Minas Gerais",
+      "description": "In January 1996, multiple reports emerged from Varginha, Brazil, describing the capture of strange creatures by Brazilian military. Witnesses included military personnel who described unusual biological entities. Official Brazilian military documents remain classified.",
+      "dateOfIncident": "1996-01-20",
+      "tags": ["ufo", "entities", "military", "brazil", "capture"],
+      "createdAt": "2024-02-25T16:30:00.000Z",
+      "updatedAt": "2024-02-25T16:30:00.000Z"
+    }
+  ],
+  "claims": [
+    {
+      "title": "Major Jesse Marcel Debris Testimony",
+      "claimType": "testimony",
+      "summary": "Intelligence officer describes unusual properties of recovered materials",
+      "description": "Major Jesse Marcel, senior intelligence officer at Roswell Army Air Field, provided detailed testimony about debris materials. He described thin metal-like material that could not be cut, burned, or deformed by conventional means. Marcel stated the material possessed memory properties, returning to original shape when folded.",
+      "case_ref": "Roswell UFO Crash Investigation",
+      "tags": ["witness", "military", "debris", "testimony"],
+      "createdAt": "2024-01-15T11:00:00.000Z",
+      "updatedAt": "2024-01-15T11:00:00.000Z"
+    },
+    {
+      "title": "Phoenix Lights Video Documentation",
+      "claimType": "evidence",
+      "summary": "Multiple amateur videographers capture V-formation of lights",
+      "description": "Several Phoenix residents recorded the March 1997 lights phenomenon on video. The recordings show five to seven lights in perfect V-formation, remaining stationary for extended periods before moving as a unit. Professional news helicopters also documented the event.",
+      "case_ref": "Phoenix Lights Mass Sighting",
+      "tags": ["video", "evidence", "formation", "multiple_recordings"],
+      "createdAt": "2024-01-20T15:00:00.000Z",
+      "updatedAt": "2024-01-20T15:00:00.000Z"
+    },
+    {
+      "title": "Colonel Halt Rendlesham Memo",
+      "claimType": "statement",
+      "summary": "Deputy Base Commander documents UFO encounters in official memorandum",
+      "description": "Colonel Charles Halt wrote an official memorandum describing the Rendlesham Forest events. The memo includes observations of strange lights, radiation readings from a Geiger counter, and physical evidence including depressions in the ground. Halt also noted that the objects were tracked on radar.",
+      "case_ref": "Rendlesham Forest Incident",
+      "tags": ["military", "official", "memorandum", "radar"],
+      "createdAt": "2024-01-10T10:30:00.000Z",
+      "updatedAt": "2024-01-10T10:30:00.000Z"
+    },
+    {
+      "title": "Commander David Fravor FLIR Video",
+      "claimType": "evidence",
+      "summary": "Navy pilot records unidentified object on infrared camera",
+      "description": "Commander David Fravor and his weapons system operator captured FLIR video of a white oblong object approximately 40 feet long. The object demonstrated 'impossible' flight characteristics, including instantaneous acceleration and hovering without visible propulsion. The video was officially released by the Pentagon in 2020.",
+      "case_ref": "Tic Tac USS Nimitz Encounter",
+      "tags": ["navy", "flir", "video", "official_release"],
+      "createdAt": "2024-02-01T12:00:00.000Z",
+      "updatedAt": "2024-02-01T12:00:00.000Z"
+    },
+    {
+      "title": "Belgian Military Radar Confirmation",
+      "claimType": "evidence",
+      "summary": "Official radar data confirms multiple unidentified targets",
+      "description": "Belgian military radar systems tracked multiple unidentified objects during the 1989-1990 UFO wave. The objects performed maneuvers exceeding 40G forces and speeds beyond conventional aircraft capabilities. Belgian military held press conference acknowledging the events.",
+      "case_ref": "Belgian UFO Wave",
+      "tags": ["military", "radar", "official", "press_conference"],
+      "createdAt": "2024-01-25T14:00:00.000Z",
+      "updatedAt": "2024-01-25T14:00:00.000Z"
+    },
+    {
+      "title": "Shag Harbour Witness Accounts",
+      "claimType": "testimony",
+      "summary": "Multiple witnesses describe object crashing into harbor",
+      "description": "Several residents of Shag Harbour, Nova Scotia, observed a large illuminated object descend rapidly and crash into the water with a loud whistling sound. Witnesses described the object as approximately 60 feet in diameter with flashing lights. The impact created a yellow foam on the water surface.",
+      "case_ref": "Shag Harbour UFO Incident",
+      "tags": ["witness", "crash", "water", "multiple_observers"],
+      "createdAt": "2024-02-05T11:00:00.000Z",
+      "updatedAt": "2024-02-05T11:00:00.000Z"
+    },
+    {
+      "title": "Westall School Teacher Testimony",
+      "claimType": "testimony",
+      "summary": "Educational staff describes objects observed by students",
+      "description": "Multiple teachers at Westall High School reported seeing disc-shaped objects behind the school. Science teacher Andrew Greenwood described seeing three circular objects that hovered silently before ascending rapidly. The incident was witnessed by over 200 students and staff members.",
+      "case_ref": "Westall UFO Sighting",
+      "tags": ["witness", "education", "multiple_observers", "landing"],
+      "createdAt": "2024-02-10T15:30:00.000Z",
+      "updatedAt": "2024-02-10T15:30:00.000Z"
+    },
+    {
+      "title": "United Airlines O'Hare Sighting",
+      "claimType": "testimony",
+      "summary": "Airport employees and pilots report metallic disc over gate",
+      "description": "Multiple United Airlines employees at Chicago O'Hare observed a metallic disc-shaped object hovering over Gate C17. Witnesses described the object as dark gray, rotating slowly, and approximately 20-30 feet in diameter. The object reportedly shot upward through the overcast clouds, leaving a circular hole.",
+      "case_ref": "O'Hare Airport UFO Sighting",
+      "tags": ["witness", "aviation", "multiple_observers", "hole_in_clouds"],
+      "createdAt": "2024-02-15T12:30:00.000Z",
+      "updatedAt": "2024-02-15T12:30:00.000Z"
+    },
+    {
+      "title": "Stephenville Military Pursuit",
+      "claimType": "accusation",
+      "summary": "Witnesses claim military jets pursued unidentified objects",
+      "description": "Multiple Stephenville residents reported seeing F-16 fighter jets pursuing unusual lights in the sky. Witnesses described the objects as moving erratically, with the jets unable to maintain pursuit. Military later confirmed training exercises but denied pursuit of UFOs.",
+      "case_ref": "Stephenville Lights Incident",
+      "tags": ["military", "pursuit", "jets", "conflicting_statements"],
+      "createdAt": "2024-02-20T10:00:00.000Z",
+      "updatedAt": "2024-02-20T10:00:00.000Z"
+    },
+    {
+      "title": "Varginha Military Capture Reports",
+      "claimType": "allegation",
+      "summary": "Brazilian witnesses claim military captured unusual entities",
+      "description": "Multiple witnesses in Varginha, Brazil, reported that Brazilian military captured strange creatures described as bipedal, approximately 4 feet tall, with large heads and brown oily skin. The Brazilian military conducted operations but officially denied capturing anything unusual.",
+      "case_ref": "Varginha UFO Incident",
+      "tags": ["entities", "military", "capture", "official_denial"],
+      "createdAt": "2024-02-25T16:45:00.000Z",
+      "updatedAt": "2024-02-25T16:45:00.000Z"
+    },
+    {
+      "title": "Roswell Mortician Testimony",
+      "claimType": "testimony",
+      "summary": "Funeral director claims involvement in alien body handling",
+      "description": "Glenn Dennis, mortician at Ballard Funeral Home in Roswell, reported receiving calls from Roswell Army Air Field requesting child-sized caskets and preservation chemicals for unusual bodies. Dennis claimed military personnel threatened him with silence regarding the incident.",
+      "case_ref": "Roswell UFO Crash Investigation",
+      "tags": ["witness", "bodies", "threats", "testimony"],
+      "createdAt": "2024-01-18T13:00:00.000Z",
+      "updatedAt": "2024-01-18T13:00:00.000Z"
+    },
+    {
+      "title": "Phoenix Governor Fife Symington",
+      "claimType": "statement",
+      "summary": "Arizona governor initially mocks, later acknowledges sighting",
+      "description": "Governor Fife Symington initially held a press conference mocking the Phoenix Lights, having his aide dress as an alien. Years later, Symington stated he had witnessed the event and believed it was 'otherworldly'. He called for federal investigation.",
+      "case_ref": "Phoenix Lights Mass Sighting",
+      "tags": ["official", "governor", "contradiction", "acknowledgment"],
+      "createdAt": "2024-01-22T09:00:00.000Z",
+      "updatedAt": "2024-01-22T09:00:00.000Z"
+    },
+    {
+      "title": "Rendlesham Forest Radiation Readings",
+      "claimType": "evidence",
+      "summary": "Military personnel record elevated radiation at landing site",
+      "description": "Sergeant Jim Penniston and other personnel took radiation readings at the alleged landing site in Rendlesham Forest. The Geiger counter readings were reportedly 10 times higher than background levels. The readings were documented in official military reports.",
+      "case_ref": "Rendlesham Forest Incident",
+      "tags": ["radiation", "measurements", "scientific", "landing_site"],
+      "createdAt": "2024-01-12T11:00:00.000Z",
+      "updatedAt": "2024-01-12T11:00:00.000Z"
+    },
+    {
+      "title": "Tic Tac Radar Operator Report",
+      "claimType": "evidence",
+      "summary": "USS Princeton radar tracks multiple unidentified objects",
+      "description": "Radar operators aboard USS Princeton tracked multiple unidentified objects during the 2004 encounter. The objects appeared suddenly on radar and demonstrated velocity changes exceeding Mach 10. The radar data was included in official Navy incident reports.",
+      "case_ref": "Tic Tac USS Nimitz Encounter",
+      "tags": ["radar", "navy", "velocity", "official_report"],
+      "createdAt": "2024-02-02T10:30:00.000Z",
+      "updatedAt": "2024-02-02T10:30:00.000Z"
+    },
+    {
+      "title": "Belgian F-16 Pilot Encounter",
+      "claimType": "testimony",
+      "summary": "Fighter pilots attempt interception of UFOs",
+      "description": "Belgian Air Force F-16 pilots attempted to intercept unidentified objects during the 1989-1990 wave. Pilots reported objects performing impossible maneuvers and disappearing from radar screens. The encounters were documented in official military flight logs.",
+      "case_ref": "Belgian UFO Wave",
+      "tags": ["military", "pilots", "interception", "flight_logs"],
+      "createdAt": "2024-01-26T09:30:00.000Z",
+      "updatedAt": "2024-01-26T09:30:00.000Z"
+    },
+    {
+      "title": "Shag Harbour Navy Search Report",
+      "claimType": "evidence",
+      "summary": "Royal Canadian Navy documents extensive underwater search operation",
+      "description": "Royal Canadian Navy conducted a three-day underwater search in Shag Harbour using divers and sonar equipment. Official naval reports confirm the search for a crashed object but state that nothing was recovered. The operation involved multiple naval vessels.",
+      "case_ref": "Shag Harbour UFO Incident",
+      "tags": ["navy", "search", "official_report", "underwater"],
+      "createdAt": "2024-02-06T12:00:00.000Z",
+      "updatedAt": "2024-02-06T12:00:00.000Z"
+    },
+    {
+      "title": "Westall Police Investigation",
+      "claimType": "evidence",
+      "summary": "Local police document UFO landing at school",
+      "description": "Victoria Police investigated the Westall High School UFO sighting. Police reports documented witness testimonies and examined the alleged landing site. The official police report noted unusual ground impressions but provided no explanation for the event.",
+      "case_ref": "Westall UFO Sighting",
+      "tags": ["police", "investigation", "official_report", "ground_traces"],
+      "createdAt": "2024-02-11T10:15:00.000Z",
+      "updatedAt": "2024-02-11T10:15:00.000Z"
+    },
+    {
+      "title": "O'Hare FAA Radar Data",
+      "claimType": "evidence",
+      "summary": "Federal Aviation Administration radar records object over airport",
+      "description": "FAA initially denied radar detection of the O'Hare UFO, but later internal documents revealed that radar did track an object over the airport. The FAA conducted an internal investigation but did not release findings to the public.",
+      "case_ref": "O'Hare Airport UFO Sighting",
+      "tags": ["faa", "radar", "internal_documents", "investigation"],
+      "createdAt": "2024-02-16T11:00:00.000Z",
+      "updatedAt": "2024-02-16T11:00:00.000Z"
+    },
+    {
+      "title": "Stephenville Weather Service Report",
+      "claimType": "evidence",
+      "summary": "National Weather Service confirms unusual atmospheric conditions",
+      "description": "National Weather Service in Fort Worth confirmed that weather conditions on the night of Stephenville sightings were clear with no meteorological phenomena that could explain the observations. Weather radar also tracked the unusual objects.",
+      "case_ref": "Stephenville Lights Incident",
+      "tags": ["weather", "radar", "official_confirmation", "meteorology"],
+      "createdAt": "2024-02-21T09:00:00.000Z",
+      "updatedAt": "2024-02-21T09:00:00.000Z"
+    },
+    {
+      "title": "Varginha Hospital Reports",
+      "claimType": "allegation",
+      "summary": "Local hospital treats unusual injuries from military operation",
+      "description": "Hospital staff in Varginha reportedly treated military personnel with injuries consistent with capture operations. Witnesses claim the hospital was placed under military security during the treatment. Official hospital records do not confirm these reports.",
+      "case_ref": "Varginha UFO Incident",
+      "tags": ["medical", "military", "hospital", "security"],
+      "createdAt": "2024-02-26T10:30:00.000Z",
+      "updatedAt": "2024-02-26T10:30:00.000Z"
+    },
+    {
+      "title": "Roswell Ranch Owner Testimony",
+      "claimType": "testimony",
+      "summary": "Mac Brazel describes finding debris on his ranch",
+      "description": "William 'Mac' Brazel, rancher who discovered the Roswell debris, described finding a large field of strange materials. He reported rubber strips, tinfoil-like material, tough paper, and small sticks. Brazel initially thought it might be a weather balloon but was unsure.",
+      "case_ref": "Roswell UFO Crash Investigation",
+      "tags": ["witness", "discovery", "ranch", "debris"],
+      "createdAt": "2024-01-17T14:00:00.000Z",
+      "updatedAt": "2024-01-17T14:00:00.000Z"
+    },
+    {
+      "title": "Phoenix Lights Scientific Analysis",
+      "claimType": "evidence",
+      "summary": "Scientists analyze video footage of lights formation",
+      "description": "Optical physicists and atmospheric scientists analyzed the Phoenix Lights videos. Their analysis concluded the lights were not conventional aircraft, flares, or astronomical phenomena. The study noted the lights' unusual stability and coordinated movement.",
+      "case_ref": "Phoenix Lights Mass Sighting",
+      "tags": ["scientific", "analysis", "video_analysis", "physics"],
+      "createdAt": "2024-01-23T10:30:00.000Z",
+      "updatedAt": "2024-01-23T10:30:00.000Z"
+    },
+    {
+      "title": "Rendlesham Forest Binary Code",
+      "claimType": "evidence",
+      "summary": "Sergeant Jim Penniston claims to receive binary message from craft",
+      "description": "Sergeant Jim Penniston reported that after touching the craft in Rendlesham Forest, he received a stream of binary numbers in his mind. He later transcribed these numbers, which when decoded allegedly contained coordinates and a message about ongoing human monitoring.",
+      "case_ref": "Rendlesham Forest Incident",
+      "tags": ["binary", "message", "contact", "decoding"],
+      "createdAt": "2024-01-14T13:00:00.000Z",
+      "updatedAt": "2024-01-14T13:00:00.000Z"
+    },
+    {
+      "title": "Tic Tac Sensor Data",
+      "claimType": "evidence",
+      "summary": "Advanced sensor systems record object characteristics",
+      "description": "Multiple sensor systems aboard USS Nimitz recorded detailed data on the Tic Tac objects. This included radar, electro-optical, and electronic warfare sensor data. The objects demonstrated stealth capabilities and extreme acceleration beyond known technology.",
+      "case_ref": "Tic Tac USS Nimitz Encounter",
+      "tags": ["sensors", "data", "stealth", "technology"],
+      "createdAt": "2024-02-03T11:30:00.000Z",
+      "updatedAt": "2024-02-03T11:30:00.000Z"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Project Blue Book Special Report No. 14",
+      "type": "document",
+      "description": "Official USAF investigation report on Roswell incident",
+      "publicationDate": "1966-05-05",
+      "verificationStatus": "verified",
+      "case_ref": "Roswell UFO Crash Investigation",
+      "claim_ref": "Major Jesse Marcel Debris Testimony",
+      "tags": ["official", "military", "declassified", "analysis"],
+      "createdAt": "2024-01-15T12:00:00.000Z",
+      "updatedAt": "2024-01-15T12:00:00.000Z"
+    },
+    {
+      "title": "Phoenix News Channel 3 Video Recording",
+      "type": "video",
+      "description": "Professional news footage of Phoenix Lights phenomenon",
+      "publicationDate": "1997-03-13",
+      "verificationStatus": "verified",
+      "case_ref": "Phoenix Lights Mass Sighting",
+      "claim_ref": "Phoenix Lights Video Documentation",
+      "tags": ["media", "news", "professional", "original"],
+      "createdAt": "2024-01-20T16:00:00.000Z",
+      "updatedAt": "2024-01-20T16:00:00.000Z"
+    },
+    {
+      "title": "Colonel Halt Memorandum Copy",
+      "type": "document",
+      "description": "Original memorandum documenting Rendlesham Forest events",
+      "publicationDate": "1980-12-27",
+      "verificationStatus": "verified",
+      "case_ref": "Rendlesham Forest Incident",
+      "claim_ref": "Colonel Halt Rendlesham Memo",
+      "tags": ["official", "military", "original", "memorandum"],
+      "createdAt": "2024-01-10T11:45:00.000Z",
+      "updatedAt": "2024-01-10T11:45:00.000Z"
+    },
+    {
+      "title": "USS Nimitz FLIR Video - Pentagon Release",
+      "type": "video",
+      "description": "Official Pentagon release of Tic Tac encounter video",
+      "publicationDate": "2020-04-27",
+      "verificationStatus": "verified",
+      "case_ref": "Tic Tac USS Nimitz Encounter",
+      "claim_ref": "Commander David Fravor FLIR Video",
+      "tags": ["official", "pentagon", "declassified", "navy"],
+      "createdAt": "2024-02-01T13:00:00.000Z",
+      "updatedAt": "2024-02-01T13:00:00.000Z"
+    },
+    {
+      "title": "Belgian Military Press Conference Transcript",
+      "type": "document",
+      "description": "Official transcript of military press conference on UFO wave",
+      "publicationDate": "1990-06-15",
+      "verificationStatus": "verified",
+      "case_ref": "Belgian UFO Wave",
+      "claim_ref": "Belgian Military Radar Confirmation",
+      "tags": ["official", "military", "transcript", "press_conference"],
+      "createdAt": "2024-01-25T14:30:00.000Z",
+      "updatedAt": "2024-01-25T14:30:00.000Z"
+    },
+    {
+      "title": "Royal Canadian Navy Search Report",
+      "type": "document",
+      "description": "Official naval report on Shag Harbour underwater search",
+      "publicationDate": "1967-10-07",
+      "verificationStatus": "verified",
+      "case_ref": "Shag Harbour UFO Incident",
+      "claim_ref": "Shag Harbour Navy Search Report",
+      "tags": ["official", "naval", "search", "canada"],
+      "createdAt": "2024-02-05T12:30:00.000Z",
+      "updatedAt": "2024-02-05T12:30:00.000Z"
+    },
+    {
+      "title": "Westall High School Incident Report",
+      "type": "document",
+      "description": "Official school documentation of UFO sighting",
+      "publicationDate": "1966-04-07",
+      "verificationStatus": "verified",
+      "case_ref": "Westall UFO Sighting",
+      "claim_ref": "Westall School Teacher Testimony",
+      "tags": ["official", "education", "incident_report", "australia"],
+      "createdAt": "2024-02-10T15:45:00.000Z",
+      "updatedAt": "2024-02-10T15:45:00.000Z"
+    },
+    {
+      "title": "Chicago Tribune O'Hare Sighting Report",
+      "type": "document",
+      "description": "Newspaper coverage of airport UFO incident",
+      "publicationDate": "2006-11-08",
+      "verificationStatus": "verified",
+      "case_ref": "O'Hare Airport UFO Sighting",
+      "claim_ref": "United Airlines O'Hare Sighting",
+      "tags": ["media", "newspaper", "aviation", "chicago"],
+      "createdAt": "2024-02-15T12:45:00.000Z",
+      "updatedAt": "2024-02-15T12:45:00.000Z"
+    },
+    {
+      "title": "Stephenville Empire-Tribune Coverage",
+      "type": "document",
+      "description": "Local newspaper reports on UFO sightings",
+      "publicationDate": "2008-01-09",
+      "verificationStatus": "verified",
+      "case_ref": "Stephenville Lights Incident",
+      "claim_ref": "Stephenville Military Pursuit",
+      "tags": ["media", "newspaper", "local", "texas"],
+      "createdAt": "2024-02-20T10:15:00.000Z",
+      "updatedAt": "2024-02-20T10:15:00.000Z"
+    },
+    {
+      "title": "Brazilian Military Internal Memo",
+      "type": "document",
+      "description": "Classified military document regarding Varginha operations",
+      "publicationDate": "1996-02-01",
+      "verificationStatus": "pending",
+      "case_ref": "Varginha UFO Incident",
+      "claim_ref": "Varginha Military Capture Reports",
+      "tags": ["classified", "military", "brazil", "internal"],
+      "createdAt": "2024-02-25T17:00:00.000Z",
+      "updatedAt": "2024-02-25T17:00:00.000Z"
+    },
+    {
+      "title": "Larry King Live - Roswell Witnesses",
+      "type": "video",
+      "description": "Television interview with Roswell witnesses",
+      "publicationDate": "1997-07-03",
+      "verificationStatus": "verified",
+      "case_ref": "Roswell UFO Crash Investigation",
+      "claim_ref": "Roswell Mortician Testimony",
+      "tags": ["media", "television", "interview", "witnesses"],
+      "createdAt": "2024-01-19T10:00:00.000Z",
+      "updatedAt": "2024-01-19T10:00:00.000Z"
+    },
+    {
+      "title": "Arizona Republic Governor Interview",
+      "type": "document",
+      "description": "Newspaper interview with Governor Symington about Phoenix Lights",
+      "publicationDate": "2007-03-13",
+      "verificationStatus": "verified",
+      "case_ref": "Phoenix Lights Mass Sighting",
+      "claim_ref": "Phoenix Governor Fife Symington",
+      "tags": ["media", "newspaper", "interview", "official"],
+      "createdAt": "2024-01-22T10:00:00.000Z",
+      "updatedAt": "2024-01-22T10:00:00.000Z"
+    },
+    {
+      "title": "Rendlesham Forest Geiger Counter Readings",
+      "type": "document",
+      "description": "Scientific report on radiation measurements at UFO site",
+      "publicationDate": "1981-01-15",
+      "verificationStatus": "verified",
+      "case_ref": "Rendlesham Forest Incident",
+      "claim_ref": "Rendlesham Forest Radiation Readings",
+      "tags": ["scientific", "radiation", "measurements", "analysis"],
+      "createdAt": "2024-01-12T11:30:00.000Z",
+      "updatedAt": "2024-01-12T11:30:00.000Z"
+    },
+    {
+      "title": "USS Princeton Radar Data Report",
+      "type": "document",
+      "description": "Technical analysis of radar tracking of UFOs",
+      "publicationDate": "2004-12-01",
+      "verificationStatus": "verified",
+      "case_ref": "Tic Tac USS Nimitz Encounter",
+      "claim_ref": "Tic Tac Radar Operator Report",
+      "tags": ["technical", "radar", "navy", "analysis"],
+      "createdAt": "2024-02-02T11:00:00.000Z",
+      "updatedAt": "2024-02-02T11:00:00.000Z"
+    },
+    {
+      "title": "Belgian Air Force Flight Logs",
+      "type": "document",
+      "description": "Official military flight logs from UFO interception attempts",
+      "publicationDate": "1990-04-30",
+      "verificationStatus": "verified",
+      "case_ref": "Belgian UFO Wave",
+      "claim_ref": "Belgian F-16 Pilot Encounter",
+      "tags": ["military", "flight_logs", "official", "interception"],
+      "createdAt": "2024-01-26T10:00:00.000Z",
+      "updatedAt": "2024-01-26T10:00:00.000Z"
+    },
+    {
+      "title": "Canadian Coast Guard Search Report",
+      "type": "document",
+      "description": "Coast Guard documentation of Shag Harbour search operations",
+      "publicationDate": "1967-10-08",
+      "verificationStatus": "verified",
+      "case_ref": "Shag Harbour UFO Incident",
+      "tags": ["official", "coast_guard", "search", "maritime"],
+      "createdAt": "2024-02-06T12:45:00.000Z",
+      "updatedAt": "2024-02-06T12:45:00.000Z"
+    },
+    {
+      "title": "Victoria Police Investigation File",
+      "type": "document",
+      "description": "Police department investigation report on Westall UFO",
+      "publicationDate": "1966-04-15",
+      "verificationStatus": "verified",
+      "case_ref": "Westall UFO Sighting",
+      "claim_ref": "Westall Police Investigation",
+      "tags": ["official", "police", "investigation", "australia"],
+      "createdAt": "2024-02-11T10:30:00.000Z",
+      "updatedAt": "2024-02-11T10:30:00.000Z"
+    },
+    {
+      "title": "FAA Internal Investigation Report",
+      "type": "document",
+      "description": "Federal Aviation Administration analysis of O'Hare UFO",
+      "publicationDate": "2006-12-15",
+      "verificationStatus": "pending",
+      "case_ref": "O'Hare Airport UFO Sighting",
+      "claim_ref": "O'Hare FAA Radar Data",
+      "tags": ["official", "aviation", "investigation", "internal"],
+      "createdAt": "2024-02-16T11:15:00.000Z",
+      "updatedAt": "2024-02-16T11:15:00.000Z"
+    }
+  ],
+  "evidence_items": [
+    {
+      "title": "Roswell Debris Fragment Photograph",
+      "type": "photo",
+      "description": "Historical photograph of metallic debris recovered from Roswell site",
+      "case_ref": "Roswell UFO Crash Investigation",
+      "claim_ref": "Major Jesse Marcel Debris Testimony",
+      "tags": ["photo", "debris", "historical", "analysis"],
+      "createdAt": "2024-01-15T13:30:00.000Z",
+      "updatedAt": "2024-01-15T13:30:00.000Z"
+    },
+    {
+      "title": "Phoenix Lights Video Compilation",
+      "type": "video",
+      "description": "Collection of amateur and professional videos showing V-formation lights",
+      "case_ref": "Phoenix Lights Mass Sighting",
+      "claim_ref": "Phoenix Lights Video Documentation",
+      "tags": ["video", "formation", "lights", "multiple_sources"],
+      "createdAt": "2024-01-20T17:15:00.000Z",
+      "updatedAt": "2024-01-20T17:15:00.000Z"
+    },
+    {
+      "title": "Rendlesham Forest Ground Impressions",
+      "type": "photo",
+      "description": "Photographs of triangular ground impressions at alleged landing site",
+      "case_ref": "Rendlesham Forest Incident",
+      "claim_ref": "Colonel Halt Rendlesham Memo",
+      "tags": ["photo", "ground_traces", "landing_site", "impressions"],
+      "createdAt": "2024-01-10T12:15:00.000Z",
+      "updatedAt": "2024-01-10T12:15:00.000Z"
+    },
+    {
+      "title": "Tic Tac FLIR Video Original",
+      "type": "video",
+      "description": "Original forward-looking infrared video of USS Nimitz encounter",
+      "case_ref": "Tic Tac USS Nimitz Encounter",
+      "claim_ref": "Commander David Fravor FLIR Video",
+      "tags": ["video", "flir", "navy", "original"],
+      "createdAt": "2024-02-01T13:30:00.000Z",
+      "updatedAt": "2024-02-01T13:30:00.000Z"
+    },
+    {
+      "title": "Belgian Radar Screen Capture",
+      "type": "photo",
+      "description": "Photograph of radar display showing unidentified targets",
+      "case_ref": "Belgian UFO Wave",
+      "claim_ref": "Belgian Military Radar Confirmation",
+      "tags": ["radar", "photo", "military", "screen_capture"],
+      "createdAt": "2024-01-25T14:45:00.000Z",
+      "updatedAt": "2024-01-25T14:45:00.000Z"
+    },
+    {
+      "title": "Shag Harbour Witness Sketch",
+      "type": "document",
+      "description": "Hand-drawn sketch of object observed crashing into water",
+      "case_ref": "Shag Harbour UFO Incident",
+      "claim_ref": "Shag Harbour Witness Accounts",
+      "tags": ["sketch", "eyewitness", "drawing", "crash"],
+      "createdAt": "2024-02-05T11:30:00.000Z",
+      "updatedAt": "2024-02-05T11:30:00.000Z"
+    },
+    {
+      "title": "Westall School Aerial Photograph",
+      "type": "photo",
+      "description": "Aerial photograph of Westall High School showing alleged landing area",
+      "case_ref": "Westall UFO Sighting",
+      "claim_ref": "Westall School Teacher Testimony",
+      "tags": ["photo", "aerial", "landing_site", "school"],
+      "createdAt": "2024-02-10T16:00:00.000Z",
+      "updatedAt": "2024-02-10T16:00:00.000Z"
+    },
+    {
+      "title": "O'Hare Airport Security Camera",
+      "type": "video",
+      "description": "Airport security camera footage showing object over gate area",
+      "case_ref": "O'Hare Airport UFO Sighting",
+      "claim_ref": "United Airlines O'Hare Sighting",
+      "tags": ["video", "security", "airport", "surveillance"],
+      "createdAt": "2024-02-15T13:00:00.000Z",
+      "updatedAt": "2024-02-15T13:00:00.000Z"
+    },
+    {
+      "title": "Stephenville Weather Radar Data",
+      "type": "document",
+      "description": "National Weather Service radar data showing unusual targets",
+      "case_ref": "Stephenville Lights Incident",
+      "claim_ref": "Stephenville Weather Service Report",
+      "tags": ["radar", "weather", "data", "scientific"],
+      "createdAt": "2024-02-20T10:30:00.000Z",
+      "updatedAt": "2024-02-20T10:30:00.000Z"
+    },
+    {
+      "title": "Varginha Military Operation Map",
+      "type": "document",
+      "description": "Map showing alleged military capture operation areas",
+      "case_ref": "Varginha UFO Incident",
+      "claim_ref": "Varginha Military Capture Reports",
+      "tags": ["map", "military", "operation", "location"],
+      "createdAt": "2024-02-25T17:15:00.000Z",
+      "updatedAt": "2024-02-25T17:15:00.000Z"
+    },
+    {
+      "title": "Roswell Ranch Site Survey",
+      "type": "document",
+      "description": "Geological survey of debris field location",
+      "case_ref": "Roswell UFO Crash Investigation",
+      "claim_ref": "Roswell Ranch Owner Testimony",
+      "tags": ["survey", "geological", "location", "analysis"],
+      "createdAt": "2024-01-17T14:30:00.000Z",
+      "updatedAt": "2024-01-17T14:30:00.000Z"
+    },
+    {
+      "title": "Phoenix Light Spectrum Analysis",
+      "type": "document",
+      "description": "Scientific analysis of light spectrum from Phoenix Lights",
+      "case_ref": "Phoenix Lights Mass Sighting",
+      "claim_ref": "Phoenix Lights Scientific Analysis",
+      "tags": ["scientific", "spectrum", "analysis", "physics"],
+      "createdAt": "2024-01-23T11:00:00.000Z",
+      "updatedAt": "2024-01-23T11:00:00.000Z"
+    },
+    {
+      "title": "Rendlesham Binary Code Transcript",
+      "type": "document",
+      "description": "Complete transcript of binary message allegedly received",
+      "case_ref": "Rendlesham Forest Incident",
+      "claim_ref": "Rendlesham Forest Binary Code",
+      "tags": ["binary", "message", "transcript", "decoding"],
+      "createdAt": "2024-01-14T13:15:00.000Z",
+      "updatedAt": "2024-01-14T13:15:00.000Z"
+    },
+    {
+      "title": "Tic Tac Sensor Data Printout",
+      "type": "document",
+      "description": "Technical printout of sensor readings from USS Nimitz",
+      "case_ref": "Tic Tac USS Nimitz Encounter",
+      "claim_ref": "Tic Tac Sensor Data",
+      "tags": ["sensor", "data", "technical", "printout"],
+      "createdAt": "2024-02-03T11:45:00.000Z",
+      "updatedAt": "2024-02-03T11:45:00.000Z"
+    }
+  ]
+}
